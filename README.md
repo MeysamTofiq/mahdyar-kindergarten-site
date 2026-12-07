@@ -1,5 +1,13 @@
 # وب‌سایت مهدیار — مهدکودک سه‌بعدی (Mahdyar Kindergarten Site)
 
+## تصاویر محیط پروژه | Screenshots
+
+صفحهٔ اصلی سایت در اجرای محلی، با محتوای نمایشی خود پروژه.
+
+Actual locally running homepage using the project's demonstration content.
+
+![صفحهٔ اصلی مهدیار — Mahdyar homepage](docs/screenshots/main.png)
+
 ## معرفی (فارسی)
 
 وب‌سایت معرفی **مهد کودک** با تجربه **سه‌بعدی (Three.js)** — شش مسیر داخلی: خانه، امکانات، نمونه اپ، والدین، تعرفه‌ها و تماس. رابط کاربری فارسی و راست‌به‌چپ (RTL) با فونت‌های محلی، بدون نیاز به CDN. خروجی در پوشه `dist/` کاملاً استاتیک است و به Node یا بک‌اند نیاز ندارد.
